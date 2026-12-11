@@ -1,0 +1,6 @@
+{
+  "_comment": "Une voix ElevenLabs par personnage, réutilisée pour toujours. Remplace les voice_id par les tiens (Voice Library). Ne clone jamais la voix d'une vraie personne.",
+  "model_id": "eleven_multilingual_v2",
+  "hero": { "voice_id": "REMPLACE_PAR_VOICE_ID_HEROS", "stability": 0.8, "style": 0.0 },
+  "friend": { "voice_id": "REMPLACE_PAR_VOICE_ID_AMI", "stability": 0.4, "style": 0.4 }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "vesting-reel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VESTING reel V1 — 100% code (Remotion + Three.js low-poly)",
+  "scripts": {
+    "studio": "remotion studio",
+    "captions": "node scripts/captions.mjs",
+    "stills": "bash scripts/check.sh",
+    "render": "bash scripts/render.sh"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/libre-caslon-text": "^5.3.1",
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.549",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

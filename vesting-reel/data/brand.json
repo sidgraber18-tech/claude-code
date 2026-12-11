@@ -1,0 +1,17 @@
+{
+  "name": "VESTING",
+  "mark": "VESTING ®",
+  "url": "vesting.shop",
+  "drop": "DROP 001",
+  "tagline": "Wear the best tee to larp",
+  "product": "Used Claude Tee",
+  "price": "CHF 37.00",
+  "colors": {
+    "teal": "#006d7e",
+    "tealDark": "#04333d",
+    "yellow": "#ffe600",
+    "ink": "#0a1d21",
+    "tee": "#15181c",
+    "print": "#f4f4f0"
+  }
+}
