@@ -46,6 +46,7 @@ export const OnScreenText: React.FC<{ text: string; top: number; size?: number; 
       textTransform: upper ? 'uppercase' : 'none',
       WebkitTextStroke: `${Math.round(size / 7)}px #000`,
       paintOrder: 'stroke fill',
+      whiteSpace: 'pre-line',
     }}
   >
     {text}

@@ -1,50 +1,63 @@
 {
   "mode": "estimate",
-  "generatedAt": "2026-12-11T14:02:21.152Z",
   "lines": [
     {
       "id": "brag-0",
+      "key": "7b4f38e511d6",
       "scene": "brag",
       "speaker": "friend",
       "show": true,
       "audio": null,
       "startMs": 3300,
-      "endMs": 5372,
+      "endMs": 6113,
       "words": [
         {
-          "text": "I",
+          "text": "So.",
           "key": false,
           "startMs": 3300,
-          "endMs": 3500
+          "endMs": 3576
         },
         {
-          "text": "got",
+          "text": "What",
           "key": false,
-          "startMs": 3500,
-          "endMs": 3801
+          "startMs": 3796,
+          "endMs": 4182
         },
         {
-          "text": "promoted.",
+          "text": "did",
           "key": false,
-          "startMs": 3801,
-          "endMs": 4351
+          "startMs": 4182,
+          "endMs": 4513
         },
         {
-          "text": "Six",
-          "key": true,
-          "startMs": 4571,
-          "endMs": 4871
+          "text": "you",
+          "key": false,
+          "startMs": 4513,
+          "endMs": 4844
         },
         {
-          "text": "figures.",
+          "text": "ship",
           "key": true,
-          "startMs": 4871,
-          "endMs": 5372
+          "startMs": 4844,
+          "endMs": 5230
+        },
+        {
+          "text": "this",
+          "key": false,
+          "startMs": 5230,
+          "endMs": 5616
+        },
+        {
+          "text": "sprint?",
+          "key": false,
+          "startMs": 5616,
+          "endMs": 6113
         }
       ]
     },
     {
       "id": "brag-1",
+      "key": "b29447708523",
       "scene": "brag",
       "speaker": "hero",
       "show": true,
@@ -53,7 +66,7 @@
       "endMs": 6970,
       "words": [
         {
-          "text": "Cool.",
+          "text": "Everything.",
           "key": false,
           "startMs": 6600,
           "endMs": 6970
@@ -62,71 +75,61 @@
     },
     {
       "id": "reversal-0",
+      "key": "c1b06c7f592f",
       "scene": "reversal",
       "speaker": "hero",
       "show": true,
       "audio": null,
-      "startMs": 9400,
-      "endMs": 12953,
+      "startMs": 9300,
+      "endMs": 12113,
       "words": [
         {
-          "text": "I",
+          "text": "Asked",
           "key": false,
-          "startMs": 9400,
-          "endMs": 9634
-        },
-        {
-          "text": "asked",
-          "key": false,
-          "startMs": 9634,
-          "endMs": 10102
+          "startMs": 9300,
+          "endMs": 9715
         },
         {
           "text": "Claude",
           "key": false,
-          "startMs": 10102,
-          "endMs": 10628
+          "startMs": 9715,
+          "endMs": 10181
         },
         {
-          "text": "to",
+          "text": "at",
           "key": false,
-          "startMs": 10628,
-          "endMs": 10920
+          "startMs": 10181,
+          "endMs": 10441
         },
         {
-          "text": "write",
+          "text": "nine.",
           "key": false,
-          "startMs": 10920,
-          "endMs": 11388
+          "startMs": 10441,
+          "endMs": 10804
         },
         {
-          "text": "my",
+          "text": "Shipped",
           "key": false,
-          "startMs": 11388,
-          "endMs": 11681
+          "startMs": 11024,
+          "endMs": 11542
         },
         {
-          "text": "code.",
+          "text": "by",
           "key": false,
-          "startMs": 11681,
-          "endMs": 12090
+          "startMs": 11542,
+          "endMs": 11801
         },
         {
-          "text": "It",
+          "text": "ten.",
           "key": false,
-          "startMs": 12310,
-          "endMs": 12602
-        },
-        {
-          "text": "did.",
-          "key": false,
-          "startMs": 12602,
-          "endMs": 12953
+          "startMs": 11801,
+          "endMs": 12113
         }
       ]
     },
     {
       "id": "reversal-1",
+      "key": "6c3068a313ef",
       "scene": "reversal",
       "speaker": "hero",
       "show": true,
@@ -168,82 +171,91 @@
     },
     {
       "id": "reveal-0",
+      "key": "ad2e1b31a62a",
       "scene": "reveal",
       "speaker": "friend",
       "show": true,
       "audio": null,
       "startMs": 16300,
-      "endMs": 18372,
+      "endMs": 18893,
       "words": [
         {
-          "text": "Wait —",
+          "text": "Then",
           "key": false,
           "startMs": 16300,
-          "endMs": 16681
+          "endMs": 16732
         },
         {
-          "text": "that's",
+          "text": "what",
           "key": false,
-          "startMs": 16901,
-          "endMs": 17337
+          "startMs": 16732,
+          "endMs": 17164
         },
         {
-          "text": "your",
+          "text": "do",
           "key": false,
-          "startMs": 17337,
-          "endMs": 17718
+          "startMs": 17164,
+          "endMs": 17473
         },
         {
-          "text": "job",
+          "text": "we",
           "key": false,
-          "startMs": 17718,
-          "endMs": 18045
+          "startMs": 17473,
+          "endMs": 17781
         },
         {
-          "text": "now?",
+          "text": "pay",
           "key": false,
-          "startMs": 18045,
-          "endMs": 18372
+          "startMs": 17781,
+          "endMs": 18152
+        },
+        {
+          "text": "you",
+          "key": false,
+          "startMs": 18152,
+          "endMs": 18522
+        },
+        {
+          "text": "for?",
+          "key": false,
+          "startMs": 18522,
+          "endMs": 18893
         }
       ]
     },
     {
       "id": "reveal-1",
+      "key": "9afbff9dfd5d",
       "scene": "reveal",
       "speaker": "hero",
       "show": true,
       "audio": null,
       "startMs": 19000,
-      "endMs": 20481,
+      "endMs": 20111,
       "words": [
         {
-          "text": "It's",
+          "text": "My",
           "key": false,
           "startMs": 19000,
-          "endMs": 19278
-        },
-        {
-          "text": "my",
-          "key": false,
-          "startMs": 19278,
-          "endMs": 19509
+          "endMs": 19214
         },
         {
           "text": "vesting",
           "key": true,
-          "startMs": 19509,
-          "endMs": 19972
+          "startMs": 19214,
+          "endMs": 19641
         },
         {
           "text": "schedule.",
           "key": true,
-          "startMs": 19972,
-          "endMs": 20481
+          "startMs": 19641,
+          "endMs": 20111
         }
       ]
     },
     {
       "id": "endcard-0",
+      "key": "0da7e9a182f3",
       "scene": "endcard",
       "speaker": "hero",
       "show": false,

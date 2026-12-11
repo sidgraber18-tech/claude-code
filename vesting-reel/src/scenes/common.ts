@@ -1,6 +1,6 @@
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import { ps2Frame } from '../three/psx';
-import { mouthAt, isSpeaking, type SceneData } from '../lib/timeline';
+import { mouthAt, isSpeaking, useEpisode, type SceneData } from '../lib/timeline';
 
 export type SceneProps = { scene: SceneData; startMs: number };
 
@@ -8,15 +8,16 @@ export type SceneProps = { scene: SceneData; startMs: number };
 export function useBeat(startMs: number) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const { captions } = useEpisode();
   const f = ps2Frame(frame); // mouvement à 15 i/s
   const sec = f / fps;
   const ms = startMs + sec * 1000;
   return {
     frame: f,
     sec,
-    heroMouth: mouthAt('hero', ms),
-    friendMouth: mouthAt('friend', ms),
-    friendTalking: isSpeaking('friend', ms),
+    heroMouth: mouthAt(captions, 'hero', ms),
+    friendMouth: mouthAt(captions, 'friend', ms),
+    friendTalking: isSpeaking(captions, 'friend', ms),
   };
 }
 

@@ -1,0 +1,68 @@
+{
+  "id": "vesting-02",
+  "title": "pov: your manager asks what you shipped this sprint",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "Hook",
+      "durationSec": 3,
+      "wall": "#9fb3a0",
+      "floor": "#4a3b2c",
+      "pov": "pov: your manager asks what you shipped this sprint",
+      "shirt": "LARPING UNTIL IT'S REAL",
+      "lines": []
+    },
+    {
+      "id": "brag",
+      "component": "Brag",
+      "durationSec": 6,
+      "wall": "#b9c4cc",
+      "floor": "#4a3b2c",
+      "shirt": "LARPING UNTIL IT'S REAL",
+      "lines": [
+        { "speaker": "friend", "at": 0.3, "text": "So. What did you *ship* this sprint?" },
+        { "speaker": "hero", "at": 3.6, "text": "Everything." }
+      ]
+    },
+    {
+      "id": "reversal",
+      "component": "Reversal",
+      "durationSec": 7,
+      "wall": "#006d7e",
+      "floor": "#04333d",
+      "shirt": "YOU SHOULD HAVE USED CLAUDE",
+      "lines": [
+        { "speaker": "hero", "at": 0.3, "text": "Asked Claude at nine. Shipped by ten." },
+        { "speaker": "hero", "at": 4.0, "text": "You should have *used Claude.*" }
+      ]
+    },
+    {
+      "id": "reveal",
+      "component": "Reveal",
+      "durationSec": 6,
+      "wall": "#d9c8a9",
+      "floor": "#4a3b2c",
+      "shirt": "NEED TOKENS FOR MY API",
+      "laptop": ["> git log --since=monday", "✓ 47 PRs merged", "author: claude", "vesting: on track"],
+      "lines": [
+        { "speaker": "friend", "at": 0.3, "text": "Then what do we pay you for?" },
+        { "speaker": "hero", "at": 3.0, "text": "My *vesting schedule.*" }
+      ]
+    },
+    {
+      "id": "endcard",
+      "component": "EndCard",
+      "durationSec": 3,
+      "wall": "#006d7e",
+      "floor": "#04333d",
+      "shirt": "YOU SHOULD HAVE USED CLAUDE",
+      "captions": false,
+      "lines": [
+        { "speaker": "hero", "at": 0.1, "text": "Vesting. Wear the best tee to larp." }
+      ]
+    }
+  ]
+}

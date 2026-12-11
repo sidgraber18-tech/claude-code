@@ -1,10 +1,10 @@
-import reel from '../../data/reel.json';
-import captions from '../../data/captions.json';
+import { createContext, useContext } from 'react';
 
 export type Speaker = 'hero' | 'friend';
 export type Word = { text: string; key: boolean; startMs: number; endMs: number };
 export type CaptionLine = {
   id: string;
+  key: string;
   scene: string;
   speaker: Speaker;
   show: boolean;
@@ -26,15 +26,29 @@ export type SceneData = {
   captions?: boolean;
   lines: Line[];
 };
+export type Episode = {
+  id: string;
+  title: string;
+  fps: number;
+  width: number;
+  height: number;
+  scenes: SceneData[];
+  test?: { base: string; axis: string; key: string; metric?: string; changes: Record<string, string> };
+};
+export type EpisodeBundle = { reel: Episode; captions: CaptionLine[] };
 
-export const REEL = reel as unknown as { id: string; fps: number; width: number; height: number; scenes: SceneData[] };
-export const CAPTIONS = (captions as unknown as { lines: CaptionLine[] }).lines;
+export const EpisodeContext = createContext<EpisodeBundle | null>(null);
+export function useEpisode(): EpisodeBundle {
+  const ep = useContext(EpisodeContext);
+  if (!ep) throw new Error('useEpisode() hors d’un épisode');
+  return ep;
+}
 
-export const totalFrames = () => REEL.scenes.reduce((a, s) => a + Math.round(s.durationSec * REEL.fps), 0);
+export const totalFrames = (reel: Episode) => reel.scenes.reduce((a, s) => a + Math.round(s.durationSec * reel.fps), 0);
 
 /** Ouverture de bouche 0..1 d'un personnage à l'instant ms (3 crans, façon PS2). */
-export function mouthAt(speaker: Speaker, ms: number): number {
-  for (const line of CAPTIONS) {
+export function mouthAt(captions: CaptionLine[], speaker: Speaker, ms: number): number {
+  for (const line of captions) {
     if (line.speaker !== speaker || ms < line.startMs || ms > line.endMs) continue;
     for (const w of line.words) {
       if (ms >= w.startMs && ms < w.endMs) {
@@ -49,6 +63,6 @@ export function mouthAt(speaker: Speaker, ms: number): number {
 }
 
 /** Vrai si le personnage est en train de dire une réplique (pour les gestes). */
-export function isSpeaking(speaker: Speaker, ms: number): boolean {
-  return CAPTIONS.some((l) => l.speaker === speaker && ms >= l.startMs && ms <= l.endMs);
+export function isSpeaking(captions: CaptionLine[], speaker: Speaker, ms: number): boolean {
+  return captions.some((l) => l.speaker === speaker && ms >= l.startMs && ms <= l.endMs);
 }

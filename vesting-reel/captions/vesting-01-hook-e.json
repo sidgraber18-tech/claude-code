@@ -1,0 +1,305 @@
+{
+  "mode": "estimate",
+  "lines": [
+    {
+      "id": "brag-0",
+      "key": "e7edee589a59",
+      "scene": "brag",
+      "speaker": "friend",
+      "show": true,
+      "audio": null,
+      "startMs": 3300,
+      "endMs": 5372,
+      "words": [
+        {
+          "text": "I",
+          "key": false,
+          "startMs": 3300,
+          "endMs": 3500
+        },
+        {
+          "text": "got",
+          "key": false,
+          "startMs": 3500,
+          "endMs": 3801
+        },
+        {
+          "text": "promoted.",
+          "key": false,
+          "startMs": 3801,
+          "endMs": 4351
+        },
+        {
+          "text": "Six",
+          "key": true,
+          "startMs": 4571,
+          "endMs": 4871
+        },
+        {
+          "text": "figures.",
+          "key": true,
+          "startMs": 4871,
+          "endMs": 5372
+        }
+      ]
+    },
+    {
+      "id": "brag-1",
+      "key": "c3cbfb99ad82",
+      "scene": "brag",
+      "speaker": "hero",
+      "show": true,
+      "audio": null,
+      "startMs": 6600,
+      "endMs": 6970,
+      "words": [
+        {
+          "text": "Cool.",
+          "key": false,
+          "startMs": 6600,
+          "endMs": 6970
+        }
+      ]
+    },
+    {
+      "id": "reversal-0",
+      "key": "ed82dbc8cfc7",
+      "scene": "reversal",
+      "speaker": "hero",
+      "show": true,
+      "audio": null,
+      "startMs": 9400,
+      "endMs": 12953,
+      "words": [
+        {
+          "text": "I",
+          "key": false,
+          "startMs": 9400,
+          "endMs": 9634
+        },
+        {
+          "text": "asked",
+          "key": false,
+          "startMs": 9634,
+          "endMs": 10102
+        },
+        {
+          "text": "Claude",
+          "key": false,
+          "startMs": 10102,
+          "endMs": 10628
+        },
+        {
+          "text": "to",
+          "key": false,
+          "startMs": 10628,
+          "endMs": 10920
+        },
+        {
+          "text": "write",
+          "key": false,
+          "startMs": 10920,
+          "endMs": 11388
+        },
+        {
+          "text": "my",
+          "key": false,
+          "startMs": 11388,
+          "endMs": 11681
+        },
+        {
+          "text": "code.",
+          "key": false,
+          "startMs": 11681,
+          "endMs": 12090
+        },
+        {
+          "text": "It",
+          "key": false,
+          "startMs": 12310,
+          "endMs": 12602
+        },
+        {
+          "text": "did.",
+          "key": false,
+          "startMs": 12602,
+          "endMs": 12953
+        }
+      ]
+    },
+    {
+      "id": "reversal-1",
+      "key": "6c3068a313ef",
+      "scene": "reversal",
+      "speaker": "hero",
+      "show": true,
+      "audio": null,
+      "startMs": 13000,
+      "endMs": 14852,
+      "words": [
+        {
+          "text": "You",
+          "key": false,
+          "startMs": 13000,
+          "endMs": 13292
+        },
+        {
+          "text": "should",
+          "key": false,
+          "startMs": 13292,
+          "endMs": 13731
+        },
+        {
+          "text": "have",
+          "key": false,
+          "startMs": 13731,
+          "endMs": 14072
+        },
+        {
+          "text": "used",
+          "key": true,
+          "startMs": 14072,
+          "endMs": 14413
+        },
+        {
+          "text": "Claude.",
+          "key": true,
+          "startMs": 14413,
+          "endMs": 14852
+        }
+      ]
+    },
+    {
+      "id": "reveal-0",
+      "key": "bd12e2298dbe",
+      "scene": "reveal",
+      "speaker": "friend",
+      "show": true,
+      "audio": null,
+      "startMs": 16300,
+      "endMs": 18372,
+      "words": [
+        {
+          "text": "Wait —",
+          "key": false,
+          "startMs": 16300,
+          "endMs": 16681
+        },
+        {
+          "text": "that's",
+          "key": false,
+          "startMs": 16901,
+          "endMs": 17337
+        },
+        {
+          "text": "your",
+          "key": false,
+          "startMs": 17337,
+          "endMs": 17718
+        },
+        {
+          "text": "job",
+          "key": false,
+          "startMs": 17718,
+          "endMs": 18045
+        },
+        {
+          "text": "now?",
+          "key": false,
+          "startMs": 18045,
+          "endMs": 18372
+        }
+      ]
+    },
+    {
+      "id": "reveal-1",
+      "key": "eb3740eec356",
+      "scene": "reveal",
+      "speaker": "hero",
+      "show": true,
+      "audio": null,
+      "startMs": 19000,
+      "endMs": 20481,
+      "words": [
+        {
+          "text": "It's",
+          "key": false,
+          "startMs": 19000,
+          "endMs": 19278
+        },
+        {
+          "text": "my",
+          "key": false,
+          "startMs": 19278,
+          "endMs": 19509
+        },
+        {
+          "text": "vesting",
+          "key": true,
+          "startMs": 19509,
+          "endMs": 19972
+        },
+        {
+          "text": "schedule.",
+          "key": true,
+          "startMs": 19972,
+          "endMs": 20481
+        }
+      ]
+    },
+    {
+      "id": "endcard-0",
+      "key": "0da7e9a182f3",
+      "scene": "endcard",
+      "speaker": "hero",
+      "show": false,
+      "audio": null,
+      "startMs": 22100,
+      "endMs": 24913,
+      "words": [
+        {
+          "text": "Vesting.",
+          "key": false,
+          "startMs": 22100,
+          "endMs": 22640
+        },
+        {
+          "text": "Wear",
+          "key": false,
+          "startMs": 22860,
+          "endMs": 23238
+        },
+        {
+          "text": "the",
+          "key": false,
+          "startMs": 23238,
+          "endMs": 23562
+        },
+        {
+          "text": "best",
+          "key": false,
+          "startMs": 23562,
+          "endMs": 23940
+        },
+        {
+          "text": "tee",
+          "key": false,
+          "startMs": 23940,
+          "endMs": 24264
+        },
+        {
+          "text": "to",
+          "key": false,
+          "startMs": 24264,
+          "endMs": 24535
+        },
+        {
+          "text": "larp.",
+          "key": false,
+          "startMs": 24535,
+          "endMs": 24913
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 // toujours au-dessus des 350 px du bas (zone de l'interface Instagram).
 import React from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
-import { CAPTIONS, type Word } from '../lib/timeline';
+import { useEpisode, type Word } from '../lib/timeline';
 import brand from '../../data/brand.json';
 
 const MAX_WORDS = 3;
@@ -25,8 +25,9 @@ function pages(words: Word[]): Word[][] {
 export const Captions: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const { captions } = useEpisode();
   const ms = (frame / fps) * 1000;
-  const line = CAPTIONS.find((l) => l.show && ms >= l.startMs && ms <= l.endMs + 300);
+  const line = captions.find((l) => l.show && ms >= l.startMs && ms <= l.endMs + 300);
   if (!line) return null;
   const pg = pages(line.words);
   const page = [...pg].reverse().find((p) => p[0].startMs <= ms) ?? pg[0];

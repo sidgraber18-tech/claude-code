@@ -5,7 +5,8 @@ import '@fontsource/archivo/800.css';
 import '@fontsource/archivo/900.css';
 import '@fontsource/ibm-plex-mono/700.css';
 import '@fontsource/libre-caslon-text/700.css';
-import { REEL, CAPTIONS } from './lib/timeline';
+import { EpisodeContext } from './lib/timeline';
+import { EPISODES } from './generated/episodes';
 import { Captions } from './components/Caption';
 import { Ps2Overlay } from './components/Ps2Overlay';
 import { Hook } from './scenes/Hook';
@@ -20,7 +21,10 @@ const SCENES: Record<string, React.FC<SceneProps>> = { Hook, Brag, Reversal, Rev
 // Les textures du t-shirt sont dessinées sur canvas : il faut les polices AVANT de dessiner.
 const FONTS = ['700 40px "IBM Plex Mono"', '700 40px "Libre Caslon Text"', '900 40px "Archivo"', '800 40px "Archivo"'];
 
-export const Reel: React.FC = () => {
+export const Reel: React.FC<{ id: string }> = ({ id }) => {
+  const episode = EPISODES.find((e) => e.reel.id === id);
+  if (!episode) throw new Error(`Épisode inconnu : ${id} (lance npm run build)`);
+  const { reel, captions } = episode;
   const { fps } = useVideoConfig();
   const [handle] = useState(() => delayRender('Chargement des polices'));
   const [ready, setReady] = useState(false);
@@ -33,8 +37,9 @@ export const Reel: React.FC = () => {
 
   let from = 0;
   return (
+    <EpisodeContext.Provider value={episode}>
     <AbsoluteFill style={{ background: '#000' }}>
-      {REEL.scenes.map((scene) => {
+      {reel.scenes.map((scene) => {
         const Comp = SCENES[scene.component];
         if (!Comp) throw new Error(`Scène inconnue : ${scene.component}`);
         const dur = Math.round(scene.durationSec * fps);
@@ -49,11 +54,12 @@ export const Reel: React.FC = () => {
       })}
       <Ps2Overlay />
       <Captions />
-      {CAPTIONS.filter((l) => l.audio).map((l) => (
+      {captions.filter((l) => l.audio).map((l) => (
         <Sequence key={l.id} from={Math.round((l.startMs / 1000) * fps)} name={`voix ${l.id}`}>
           <Audio src={staticFile(l.audio!)} />
         </Sequence>
       ))}
     </AbsoluteFill>
+    </EpisodeContext.Provider>
   );
 };

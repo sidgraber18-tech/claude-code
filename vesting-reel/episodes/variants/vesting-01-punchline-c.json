@@ -1,0 +1,110 @@
+{
+  "id": "vesting-01-punchline-c",
+  "title": "pov: your friend brags about his salary",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "Hook",
+      "durationSec": 3,
+      "wall": "#8fb6bd",
+      "floor": "#5a4632",
+      "pov": "pov: your friend brags about his salary",
+      "shirt": "NEED TOKENS FOR MY API",
+      "lines": []
+    },
+    {
+      "id": "brag",
+      "component": "Brag",
+      "durationSec": 6,
+      "wall": "#c9a87c",
+      "floor": "#5a4632",
+      "shirt": "NEED TOKENS FOR MY API",
+      "lines": [
+        {
+          "speaker": "friend",
+          "at": 0.3,
+          "text": "I got promoted. *Six figures.*"
+        },
+        {
+          "speaker": "hero",
+          "at": 3.6,
+          "text": "Cool."
+        }
+      ]
+    },
+    {
+      "id": "reversal",
+      "component": "Reversal",
+      "durationSec": 7,
+      "wall": "#006d7e",
+      "floor": "#04333d",
+      "shirt": "YOU SHOULD HAVE USED CLAUDE",
+      "lines": [
+        {
+          "speaker": "hero",
+          "at": 0.4,
+          "text": "I asked Claude to write my code. It did."
+        },
+        {
+          "speaker": "hero",
+          "at": 4,
+          "text": "You should have *used Claude.*"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "component": "Reveal",
+      "durationSec": 6,
+      "wall": "#e8c39a",
+      "floor": "#5a4632",
+      "shirt": "LARPING UNTIL IT'S REAL",
+      "laptop": [
+        "> claude \"write my code\"",
+        "✓ done.",
+        "tokens: low",
+        "vesting: pending…"
+      ],
+      "lines": [
+        {
+          "speaker": "friend",
+          "at": 0.3,
+          "text": "Wait — that's your job now?"
+        },
+        {
+          "speaker": "hero",
+          "at": 3,
+          "text": "*Vesting.* Not working."
+        }
+      ]
+    },
+    {
+      "id": "endcard",
+      "component": "EndCard",
+      "durationSec": 3,
+      "wall": "#006d7e",
+      "floor": "#04333d",
+      "shirt": "YOU SHOULD HAVE USED CLAUDE",
+      "captions": false,
+      "lines": [
+        {
+          "speaker": "hero",
+          "at": 0.1,
+          "text": "Vesting. Wear the best tee to larp."
+        }
+      ]
+    }
+  ],
+  "test": {
+    "base": "vesting-01",
+    "axis": "punchline",
+    "key": "c",
+    "metric": "shares_per_1k",
+    "changes": {
+      "reveal.lines.1.text": "*Vesting.* Not working."
+    }
+  }
+}

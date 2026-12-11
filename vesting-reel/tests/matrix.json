@@ -1,0 +1,49 @@
+{
+  "_regle": "Un seul élément change par variante, par rapport au témoin (l'épisode de base). Sinon on ne sait pas ce qui a fait la différence.",
+  "_chemins": "« set » : <id de scène>.<champ>, ou <id de scène>.lines.<n>.text. Les variantes sont générées dans episodes/variants/ par « npm run build ».",
+  "_cout": "hook et slogan = 0 $ (pas de nouvelle voix). Punchline = seulement la réplique modifiée (≈ 0,005 $).",
+  "tests": [
+    {
+      "base": "vesting-01",
+      "axis": "hook",
+      "question": "Quelle caption POV retient le plus dans les 3 premières secondes ?",
+      "metric": "hold_3s_pct",
+      "variants": [
+        { "key": "b", "set": { "hook.pov": "pov: your friend got promoted and won't shut up" } },
+        { "key": "c", "set": { "hook.pov": "when he says six figures like it's a lot" } },
+        { "key": "d", "set": { "hook.pov": "pov: you never told them about the vesting" } },
+        { "key": "e", "set": { "hook.pov": "him: \"six figures\"\nme:" } }
+      ]
+    },
+    {
+      "base": "vesting-01",
+      "axis": "slogan",
+      "question": "Quel t-shirt au moment du retournement fait le plus partager ?",
+      "metric": "shares_per_1k",
+      "variants": [
+        { "key": "b", "set": { "reversal.shirt": "USED CLAUDE" } },
+        { "key": "c", "set": { "reversal.shirt": "NEED TOKENS FOR MY API" } }
+      ]
+    },
+    {
+      "base": "vesting-01",
+      "axis": "punchline",
+      "question": "Quelle chute fait le plus partager ?",
+      "metric": "shares_per_1k",
+      "variants": [
+        { "key": "b", "set": { "reveal.lines.1.text": "I'm *vesting.* That's the job." } },
+        { "key": "c", "set": { "reveal.lines.1.text": "*Vesting.* Not working." } }
+      ]
+    },
+    {
+      "base": "vesting-02",
+      "axis": "hook",
+      "question": "Quelle caption POV retient le plus dans les 3 premières secondes ?",
+      "metric": "hold_3s_pct",
+      "variants": [
+        { "key": "b", "set": { "hook.pov": "when your manager asks for a sprint update" } },
+        { "key": "c", "set": { "hook.pov": "pov: you automated your job 6 months ago" } }
+      ]
+    }
+  ]
+}
